@@ -9,8 +9,8 @@ a {
     text-decoration: none;
 }
 
-p{
-    letter-spacing:0.75px;
+p {
+    letter-spacing: 0.75px;
 }
 
 html {
@@ -53,7 +53,7 @@ header {
     width: 100%;
     padding: 15px 40px;
     /* background-color: #000104; */
-    
+
 }
 
 .navbar .logo {
@@ -98,7 +98,7 @@ header {
     gap: 50px;
     font-size: 1.1rem;
     font-weight: 600;
-    
+
 }
 
 .navbar .nav-links a {
@@ -113,7 +113,7 @@ header {
 }
 
 .btn-achievements {
-    display:block;
+    display: block;
     background: linear-gradient(152deg, #48246099, #210539);
     color: #ffffff;
     border: 2px solid #2a4b8f50;
@@ -122,7 +122,7 @@ header {
     font-size: 16px;
     font-weight: bold;
     transition: 0.7s;
-    
+
 }
 
 .btn-achievements:hover {
@@ -156,7 +156,7 @@ header {
     display: flex;
     align-items: center;
     gap: 15px;
-    
+
 }
 
 .profile-badge img {
@@ -216,7 +216,7 @@ header {
     color: #ffffff;
     font-weight: 500;
     transition: 0.7s;
-    
+
 }
 
 .btn-cv:hover {
@@ -333,8 +333,29 @@ header {
     padding: 30px;
     text-align: center;
     box-shadow: 0 0 15px #3c239533;
-    transition:0.7s;
-    
+    transition: 0.7s;
+    animation: waveFloat 4s ease-in-out infinite;
+}
+
+.service-card:hover {
+    animation-play-state: paused;
+}
+
+
+
+@keyframes waveFloat {
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-12px);
+        /* ارتفاع بسيط ومناسب للموجة */
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
 }
 
 .service-card:hover {
@@ -385,6 +406,13 @@ header {
     padding: 20px;
     text-align: center;
     transition: 0.7s;
+    animation: waveFloat 4s ease-in-out infinite;
+
+}
+
+.work-experience .my-work .work:hover {
+    animation-play-state: paused;
+
 }
 
 .work-experience .my-work .work:hover {
@@ -525,8 +553,8 @@ header {
 }
 
 
-.social-contact a:hover{
-    transform:translateY(-5px)
+.social-contact a:hover {
+    transform: translateY(-5px)
 }
 
 /* Floating Social Media Buttons */
@@ -569,7 +597,7 @@ header {
     visibility: hidden;
     opacity: 0;
     transition: 0.2s;
-    
+
 }
 
 .social-wraper a {
@@ -620,7 +648,7 @@ header {
 .wraper:focus-within .social-wraper {
     opacity: 1;
     visibility: visible;
-    
+
 }
 
 .wraper:focus-within .sup-btn-plane {
