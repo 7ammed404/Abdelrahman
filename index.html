@@ -1,661 +1,451 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-      integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
-      crossorigin="anonymous"
-      referrerpolicy="no-referrer"
-    />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
+    <meta name="description" content="Official portfolio of Abdelrahman Mohamed Hammed — Software Engineer & Computer Science student specializing in Frontend Web Development (HTML5, CSS3, JavaScript), C++, Java, and AI foundations." />
+    <meta name="keywords" content="Abdelrahman Mohamed, Hammed, Abdelrahman Hammed, 7ammed404, Software Engineer, Frontend Developer, Web Developer, Portfolio, HTML5, CSS3, JavaScript, C++, Java, Al-Azhar University, DEPI" />
+    <meta name="author" content="Abdelrahman Mohamed Abdelwahab Hammed" />
+    <meta name="robots" content="index, follow" />
+    <meta property="og:title" content="Hammed | Software Engineer & Frontend Developer Portfolio" />
+    <meta property="og:description" content="Explore the projects, technical skills, and achievements of Abdelrahman Mohamed Hammed — CS Student & Software Developer." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://7ammed404.github.io/" />
+    <meta property="og:image" content="./image/portfolio.png" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+        integrity="sha512-Avb2QiuDEEvB4bZJYdft2mNjVShBftLdPG8FJ0V7irTLQ8Uo0qcPxh4Plq7G5tGm0rU+1SPhVotteLpBERwTkw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css" />
     <title>Hammed | Software Engineer Portfolio</title>
-    <link rel="icon" href="./favicon.ico" />
-  </head>
+    <link rel="icon" href="./favicon.ico">
+</head>
 
-  <body>
+<body>
     <!-- Lightweight Smooth Animated Canvas Background (Replaces heavy lagging video) -->
     <canvas id="bg-canvas"></canvas>
     <div class="bg-glow-overlay"></div>
 
     <!-- Header / Navbar -->
     <header>
-      <nav class="navbar">
-        <div class="logo">
-          <img src="./image/lllllllll.png" alt="Hammed Logo" />
-          <div class="logo-text">
-            <span class="name">Hammed</span>
-            <span class="subname">Software Engineer</span>
-          </div>
-        </div>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="./image/lllllllll.png" alt="Hammed Logo" />
+                <div class="logo-text">
+                    <span class="name">Hammed</span>
+                    <span class="subname">Software Engineer</span>
+                </div>
+            </div>
 
-        <ul class="nav-links">
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#skills">Skills</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
 
-        <div class="nav-action">
-          <a
-            href="./image/certificates.pdf"
-            class="btn-achievements"
-            target="_blank"
-          >
-            <i class="fa-solid fa-award"></i> Achievements
-          </a>
-        </div>
-      </nav>
+            <div class="nav-action">
+                <a href="./image/certificates.pdf" class="btn-achievements" target="_blank">
+                    <i class="fa-solid fa-award"></i> Achievements
+                </a>
+            </div>
+        </nav>
     </header>
 
     <main>
-      <!-- Hero Section -->
-      <section class="container" id="home">
-        <div class="hero-left">
-          <div class="profile-avatar-box">
-            <img
-              src="./image/content photo.webp"
-              alt="Abdelrahman with Laptop"
-              class="laptop-avatar"
-            />
-          </div>
-
-          <h1 class="hero-title">
-            Creating <span class="highlight-text">Modern Solutions</span> For
-            Complex Problems
-          </h1>
-
-          <p class="description">
-            I'm <strong>Abdelrahman Mohamed</strong>, a Software Engineer &amp;
-            Computer Science student specializing in building responsive,
-            high-performance web applications and clean software logic.
-          </p>
-
-          <div class="btn">
-            <a href="./image/cv.pdf" class="btn-primary" target="_blank">
-              <i class="fa-solid fa-file-arrow-down"></i> Download CV
-            </a>
-            <a href="#projects" class="btn-secondary">
-              <i class="fa-solid fa-folder-open"></i> View Projects
-            </a>
-          </div>
-        </div>
-
-        <!-- Interactive Animated Tech Radar / Network (Replaces static PNG) -->
-        <div class="hero-right">
-          <div class="tech-network">
-            <div class="radar-ring ring-1"></div>
-            <div class="radar-ring ring-2"></div>
-            <div class="radar-ring ring-3"></div>
-            <div class="radar-crosshair horizontal"></div>
-            <div class="radar-crosshair vertical"></div>
-
-            <!-- Center Core -->
-            <div class="network-core" title="Software Engineering">
-              <i class="fa-solid fa-code"></i>
-            </div>
-
-            <!-- Orbiting / Floating Tech Nodes -->
-            <div class="orbit-node node-1" title="HTML5">
-              <i class="fa-brands fa-html5" style="color: #e34f26"></i>
-            </div>
-            <div class="orbit-node node-2" title="CSS3">
-              <i class="fa-brands fa-css3-alt" style="color: #1572b6"></i>
-            </div>
-            <div class="orbit-node node-3" title="JavaScript">
-              <i class="fa-brands fa-js" style="color: #f7df1e"></i>
-            </div>
-            <div class="orbit-node node-4" title="C++">
-              <span class="cpp-badge">C++</span>
-            </div>
-            <div class="orbit-node node-5" title="Java">
-              <i class="fa-brands fa-java" style="color: #f89820"></i>
-            </div>
-            <div class="orbit-node node-6" title="GitHub">
-              <i class="fa-brands fa-github" style="color: #ffffff"></i>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- About Section -->
-      <section class="about-section" id="about">
-        <h2 class="section-title">About Me</h2>
-        <div class="about-card">
-          <div class="about-content">
-            <h3>Passionate Software Developer &amp; CS Student</h3>
-            <p>
-              I am <strong>Abdelrahman Mohamed Abdelwahab Hammed</strong>, a
-              Computer Science &amp; Information Systems student at
-              <strong>Al-Azhar University</strong> (GPA: 3.5) and a Software
-              Development Trainee at the
-              <strong>Digital Egypt Pioneers Initiative (DEPI)</strong>.
-            </p>
-            <p>
-              I combine modern front-end development skills (<strong
-                >HTML5, CSS3, JavaScript</strong
-              >) with solid programming logic and object-oriented
-              problem-solving using <strong>C++</strong> and
-              <strong>Java</strong>, alongside foundational knowledge in
-              <strong>Artificial Intelligence</strong>. My goal is to turn ideas
-              into clean, fast, and user-friendly digital experiences.
-            </p>
-            <div class="about-highlights">
-              <div class="highlight-item">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <div>
-                  <h4>Al-Azhar University</h4>
-                  <span>B.Sc. Computer Science (GPA 3.5)</span>
+        <!-- Hero Section -->
+        <section class="container" id="home">
+            <div class="hero-left">
+                <div class="profile-avatar-box">
+                    <img src="./image/content photo.webp" alt="Abdelrahman with Laptop" class="laptop-avatar">
                 </div>
-              </div>
-              <div class="highlight-item">
-                <i class="fa-solid fa-laptop-code"></i>
-                <div>
-                  <h4>DEPI Trainee</h4>
-                  <span>Software Development Track</span>
+
+                <h1 class="hero-title">
+                    Creating <span class="highlight-text">Modern Solutions</span> For Complex Problems
+                </h1>
+
+                <p class="description">
+                    I'm <strong>Abdelrahman Mohamed</strong>, a Software Engineer &amp; Computer Science student
+                    specializing in building responsive, high-performance web applications and clean software logic.
+                </p>
+
+                <div class="btn">
+                    <a href="./image/cv.pdf" class="btn-primary" target="_blank">
+                        <i class="fa-solid fa-file-arrow-down"></i> Download CV
+                    </a>
+                    <a href="#projects" class="btn-secondary">
+                        <i class="fa-solid fa-folder-open"></i> View Projects
+                    </a>
                 </div>
-              </div>
-              <div class="highlight-item">
-                <i class="fa-solid fa-certificate"></i>
-                <div>
-                  <h4>Certified Developer</h4>
-                  <span>C++ (Tech-B E) &amp; AI (HP LIFE)</span>
+            </div>
+
+            <!-- Interactive Animated Tech Radar / Network (Replaces static PNG) -->
+            <div class="hero-right">
+                <div class="tech-network">
+                    <div class="radar-ring ring-1"></div>
+                    <div class="radar-ring ring-2"></div>
+                    <div class="radar-ring ring-3"></div>
+                    <div class="radar-crosshair horizontal"></div>
+                    <div class="radar-crosshair vertical"></div>
+
+                    <!-- Center Core -->
+                    <div class="network-core" title="Software Engineering">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <!-- Orbiting / Floating Tech Nodes -->
+                    <div class="orbit-node node-1" title="HTML5">
+                        <i class="fa-brands fa-html5" style="color: #e34f26;"></i>
+                    </div>
+                    <div class="orbit-node node-2" title="CSS3">
+                        <i class="fa-brands fa-css3-alt" style="color: #1572b6;"></i>
+                    </div>
+                    <div class="orbit-node node-3" title="JavaScript">
+                        <i class="fa-brands fa-js" style="color: #f7df1e;"></i>
+                    </div>
+                    <div class="orbit-node node-4" title="C++">
+                        <span class="cpp-badge">C++</span>
+                    </div>
+                    <div class="orbit-node node-5" title="Java">
+                        <i class="fa-brands fa-java" style="color: #f89820;"></i>
+                    </div>
+                    <div class="orbit-node node-6" title="GitHub">
+                        <i class="fa-brands fa-github" style="color: #ffffff;"></i>
+                    </div>
                 </div>
-              </div>
             </div>
-          </div>
-        </div>
-      </section>
+        </section>
 
-      <!-- Skills Section -->
-      <section class="skills" id="skills">
-        <div class="skills-container">
-          <div class="skills-title">
-            <h5 class="badge-pill">Technologies &amp; Stack</h5>
-            <h3>Making Apps With Modern Technologies</h3>
-            <p>
-              Hover over each technology to explore the core languages and tools
-              I use to build software.
-            </p>
-          </div>
+        <!-- About Section -->
+        <section class="about-section" id="about">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-card">
+                <div class="about-content">
+                    <h3>Passionate Software Developer &amp; CS Student</h3>
+                    <p>
+                        I am <strong>Abdelrahman Mohamed Abdelwahab Hammed</strong>, a Computer Science &amp; Information
+                        Systems student at <strong>Al-Azhar University</strong> (GPA: 3.5) and a Software Development
+                        Trainee at the <strong>Digital Egypt Pioneers Initiative (DEPI)</strong>.
+                    </p>
+                    <p>
+                        I combine modern front-end development skills (<strong>HTML5, CSS3, JavaScript</strong>) with
+                        solid programming logic and object-oriented problem-solving using <strong>C++</strong> and
+                        <strong>Java</strong>, alongside foundational knowledge in <strong>Artificial Intelligence</strong>.
+                        My goal is to turn ideas into clean, fast, and user-friendly digital experiences.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <h4>Al-Azhar University</h4>
+                                <span>B.Sc. Computer Science (GPA 3.5)</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-laptop-code"></i>
+                            <div>
+                                <h4>DEPI Trainee</h4>
+                                <span>Software Development Track</span>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="fa-solid fa-certificate"></i>
+                            <div>
+                                <h4>Certified Developer</h4>
+                                <span>C++ (Tech-B E) &amp; AI (HP LIFE)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-          <div class="skills-grid">
-            <div
-              class="skill-card"
-              data-skill="Semantic structure & clean markup"
-            >
-              <i class="fa-brands fa-html5" style="color: #e34f26"></i>
-              <h4>HTML5</h4>
-              <span class="skill-tag">Frontend</span>
-            </div>
+        <!-- Skills Section -->
+        <section class="skills" id="skills">
+            <div class="skills-container">
+                <div class="skills-title">
+                    <h5 class="badge-pill">Technologies &amp; Stack</h5>
+                    <h3>Making Apps With Modern Technologies</h3>
+                    <p>Hover over each technology to explore the core languages and tools I use to build software.</p>
+                </div>
 
-            <div
-              class="skill-card"
-              data-skill="Responsive Grid, Flexbox & modern UI"
-            >
-              <i class="fa-brands fa-css3-alt" style="color: #38bdf8"></i>
-              <h4>CSS3</h4>
-              <span class="skill-tag">Styling</span>
-            </div>
+                <div class="skills-grid">
+                    <div class="skill-card" data-skill="Semantic structure & clean markup">
+                        <i class="fa-brands fa-html5" style="color: #e34f26;"></i>
+                        <h4>HTML5</h4>
+                        <span class="skill-tag">Frontend</span>
+                    </div>
 
-            <div
-              class="skill-card"
-              data-skill="DOM manipulation & interactive web logic"
-            >
-              <i class="fa-brands fa-js" style="color: #facc15"></i>
-              <h4>JavaScript</h4>
-              <span class="skill-tag">Interactivity</span>
-            </div>
+                    <div class="skill-card" data-skill="Responsive Grid, Flexbox & modern UI">
+                        <i class="fa-brands fa-css3-alt" style="color: #38bdf8;"></i>
+                        <h4>CSS3</h4>
+                        <span class="skill-tag">Styling</span>
+                    </div>
 
-            <div
-              class="skill-card"
-              data-skill="OOP, Data Structures & Problem Solving"
-            >
-              <div class="custom-skill-icon">C++</div>
-              <h4>C++</h4>
-              <span class="skill-tag">Core Logic</span>
-            </div>
+                    <div class="skill-card" data-skill="DOM manipulation & interactive web logic">
+                        <i class="fa-brands fa-js" style="color: #facc15;"></i>
+                        <h4>JavaScript</h4>
+                        <span class="skill-tag">Interactivity</span>
+                    </div>
 
-            <div
-              class="skill-card"
-              data-skill="Object-Oriented Programming & App Logic"
-            >
-              <i class="fa-brands fa-java" style="color: #fb923c"></i>
-              <h4>Java</h4>
-              <span class="skill-tag">OOP</span>
-            </div>
+                    <div class="skill-card" data-skill="OOP, Data Structures & Problem Solving">
+                        <div class="custom-skill-icon">C++</div>
+                        <h4>C++</h4>
+                        <span class="skill-tag">Core Logic</span>
+                    </div>
 
-            <div
-              class="skill-card"
-              data-skill="AI Fundamentals & Machine Learning basics"
-            >
-              <i class="fa-solid fa-brain" style="color: #a78bfa"></i>
-              <h4>AI Foundations</h4>
-              <span class="skill-tag">AI / ML</span>
-            </div>
+                    <div class="skill-card" data-skill="Object-Oriented Programming & App Logic">
+                        <i class="fa-brands fa-java" style="color: #fb923c;"></i>
+                        <h4>Java</h4>
+                        <span class="skill-tag">OOP</span>
+                    </div>
 
-            <div
-              class="skill-card"
-              data-skill="Version control & collaborative workflows"
-            >
-              <i class="fa-brands fa-git-alt" style="color: #f97316"></i>
-              <h4>Git &amp; GitHub</h4>
-              <span class="skill-tag">Tools</span>
-            </div>
+                    <div class="skill-card" data-skill="AI Fundamentals & Machine Learning basics">
+                        <i class="fa-solid fa-brain" style="color: #a78bfa;"></i>
+                        <h4>AI Foundations</h4>
+                        <span class="skill-tag">AI / ML</span>
+                    </div>
 
-            <div
-              class="skill-card"
-              data-skill="Mobile-first & cross-device compatibility"
-            >
-              <i
-                class="fa-solid fa-mobile-screen-button"
-                style="color: #2dd4bf"
-              ></i>
-              <h4>Responsive UI</h4>
-              <span class="skill-tag">Design</span>
-            </div>
-          </div>
-        </div>
-      </section>
+                    <div class="skill-card" data-skill="Version control & collaborative workflows">
+                        <i class="fa-brands fa-git-alt" style="color: #f97316;"></i>
+                        <h4>Git &amp; GitHub</h4>
+                        <span class="skill-tag">Tools</span>
+                    </div>
 
-      <!-- Projects Section -->
-      <section class="works" id="projects">
-        <div class="work-experience">
-          <h2 class="section-title">My Projects</h2>
-          <div class="my-work">
-            <!-- Project 1 -->
-            <div class="work">
-              <div class="img-work">
-                <img src="./image/id-card.png" alt="Information Card" />
-              </div>
-              <div class="title-work">
-                <h3>Information Card</h3>
-                <p>
-                  A responsive profile card built with HTML and CSS, featuring a
-                  clean layout and modern design for presenting personal
-                  information.
-                </p>
-              </div>
-              <div class="work-actions">
-                <a
-                  href="https://7ammed404.github.io/Information_ID/"
-                  target="_blank"
-                  class="btn-project"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/7ammed404/Information_ID"
-                  target="_blank"
-                  class="btn-code"
-                  title="Source Code"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
+                    <div class="skill-card" data-skill="Mobile-first & cross-device compatibility">
+                        <i class="fa-solid fa-mobile-screen-button" style="color: #2dd4bf;"></i>
+                        <h4>Responsive UI</h4>
+                        <span class="skill-tag">Design</span>
+                    </div>
+                </div>
             </div>
+        </section>
 
-            <!-- Project 2 -->
-            <div class="work">
-              <div class="img-work">
-                <img src="./image/dasbord.png" alt="Dashboard Analytics" />
-              </div>
-              <div class="title-work">
-                <h3>Dashboard Analytics</h3>
-                <p>
-                  A responsive dashboard interface built with HTML and CSS,
-                  designed to display statistics using modern cards and CSS Grid
-                  layouts.
-                </p>
-              </div>
-              <div class="work-actions">
-                <a
-                  href="https://7ammed404.github.io/Smart_board/"
-                  target="_blank"
-                  class="btn-project"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/7ammed404/Smart_board"
-                  target="_blank"
-                  class="btn-code"
-                  title="Source Code"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
+        <!-- Projects Section -->
+        <section class="works" id="projects">
+            <div class="work-experience">
+                <h2 class="section-title">My Projects</h2>
+                <div class="my-work">
 
-            <!-- Project 3 -->
-            <div class="work">
-              <div class="img-work">
-                <img src="./image/mine-web.png" alt="Mine Project" />
-              </div>
-              <div class="title-work">
-                <h3>Mine Project</h3>
-                <p>
-                  A responsive landing page developed with HTML and CSS,
-                  featuring a modern dark interface and smooth user experience.
-                </p>
-              </div>
-              <div class="work-actions">
-                <a
-                  href="https://7ammed404.github.io/minie_project/"
-                  target="_blank"
-                  class="btn-project"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/7ammed404/minie_project"
-                  target="_blank"
-                  class="btn-code"
-                  title="Source Code"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
+                    <!-- Project 1 -->
+                    <div class="work">
+                        <div class="img-work">
+                            <img src="./image/id-card.png" alt="Information Card">
+                        </div>
+                        <div class="title-work">
+                            <h3>Information Card</h3>
+                            <p>A responsive profile card built with HTML and CSS, featuring a clean layout and modern
+                                design for presenting personal information.</p>
+                        </div>
+                        <div class="work-actions">
+                            <a href="https://7ammed404.github.io/Information_ID/" target="_blank" class="btn-project">
+                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/7ammed404/Information_ID" target="_blank" class="btn-code" title="Source Code">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
 
-            <!-- Project 4 -->
-            <div class="work">
-              <div class="img-work">
-                <img src="./image/hospital.png" alt="Hospital Website" />
-              </div>
-              <div class="title-work">
-                <h3>Hospital Website</h3>
-                <p>
-                  A responsive hospital website built with HTML and CSS,
-                  providing a clean design for healthcare information and
-                  appointment booking.
-                </p>
-              </div>
-              <div class="work-actions">
-                <a
-                  href="https://7ammed404.github.io/hospital/"
-                  target="_blank"
-                  class="btn-project"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/7ammed404/hospital"
-                  target="_blank"
-                  class="btn-code"
-                  title="Source Code"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
+                    <!-- Project 2 -->
+                    <div class="work">
+                        <div class="img-work">
+                            <img src="./image/dasbord.png" alt="Dashboard Analytics">
+                        </div>
+                        <div class="title-work">
+                            <h3>Dashboard Analytics</h3>
+                            <p>A responsive dashboard interface built with HTML and CSS, designed to display statistics
+                                using modern cards and CSS Grid layouts.</p>
+                        </div>
+                        <div class="work-actions">
+                            <a href="https://7ammed404.github.io/Smart_board/" target="_blank" class="btn-project">
+                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/7ammed404/Smart_board" target="_blank" class="btn-code" title="Source Code">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
 
-            <!-- Project 5 -->
-            <div class="work">
-              <div class="img-work">
-                <img src="./image/restr.png" alt="Restaurant Website" />
-              </div>
-              <div class="title-work">
-                <h3>Restaurant Website</h3>
-                <p>
-                  A modern restaurant website built with HTML and CSS, featuring
-                  an elegant layout, menu sections, and responsive design.
-                </p>
-              </div>
-              <div class="work-actions">
-                <a
-                  href="https://7ammed404.github.io/restaurant/"
-                  target="_blank"
-                  class="btn-project"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/7ammed404/restaurant"
-                  target="_blank"
-                  class="btn-code"
-                  title="Source Code"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
+                    <!-- Project 3 -->
+                    <div class="work">
+                        <div class="img-work">
+                            <img src="./image/mine-web.png" alt="Mine Project">
+                        </div>
+                        <div class="title-work">
+                            <h3>Mine Project</h3>
+                            <p>A responsive landing page developed with HTML and CSS, featuring a modern dark interface
+                                and smooth user experience.</p>
+                        </div>
+                        <div class="work-actions">
+                            <a href="https://7ammed404.github.io/minie_project/" target="_blank" class="btn-project">
+                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/7ammed404/minie_project" target="_blank" class="btn-code" title="Source Code">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
 
-            <!-- Project 6 -->
-            <div class="work">
-              <div class="img-work">
-                <img src="./image/portfolio.png" alt="Portfolio Website" />
-              </div>
-              <div class="title-work">
-                <h3>Portfolio Website</h3>
-                <p>
-                  A personal portfolio built with HTML and CSS, showcasing
-                  projects, technical skills, and professional achievements.
-                </p>
-              </div>
-              <div class="work-actions">
-                <a
-                  href="https://7ammed404.github.io/portfolio1/"
-                  target="_blank"
-                  class="btn-project"
-                >
-                  Live Demo
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/7ammed404/portfolio1"
-                  target="_blank"
-                  class="btn-code"
-                  title="Source Code"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
+                    <!-- Project 4 -->
+                    <div class="work">
+                        <div class="img-work">
+                            <img src="./image/hospital.png" alt="Hospital Website">
+                        </div>
+                        <div class="title-work">
+                            <h3>Hospital Website</h3>
+                            <p>A responsive hospital website built with HTML and CSS, providing a clean design for
+                                healthcare information and appointment booking.</p>
+                        </div>
+                        <div class="work-actions">
+                            <a href="https://7ammed404.github.io/hospital/" target="_blank" class="btn-project">
+                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/7ammed404/hospital" target="_blank" class="btn-code" title="Source Code">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
 
-            <!-- Project 7: FutureTech 2040 -->
-            <div class="work">
-              <div class="img-work">
-                <!-- Make sure to place FutureTech 2040.png inside ./image/ folder -->
-                <img
-                  src="./image/FutureTech 2040.png"
-                  alt="FutureTech 2040"
-                  onerror="
-                    this.onerror = null;
-                    this.src = './image/dasbord.png';
-                  "
-                />
-              </div>
-              <div class="title-work">
-                <h3>FutureTech 2040</h3>
-                <p>
-                  A futuristic technology concept web project built with modern
-                  layout structures, sleek visuals, and responsive design.
-                </p>
-              </div>
-              <div class="work-actions">
-                <a
-                  href="https://7ammed404.github.io/Future_Tech_2040/"
-                  target="_blank"
-                  class="btn-project"
-                >
-                  View on GitHub
-                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                </a>
-                <a
-                  href="https://github.com/7ammed404/Future_Tech_2040"
-                  target="_blank"
-                  class="btn-code"
-                  title="Source Code"
-                >
-                  <i class="fa-brands fa-github"></i>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+                    <!-- Project 5 -->
+                    <div class="work">
+                        <div class="img-work">
+                            <img src="./image/restr.png" alt="Restaurant Website">
+                        </div>
+                        <div class="title-work">
+                            <h3>Restaurant Website</h3>
+                            <p>A modern restaurant website built with HTML and CSS, featuring an elegant layout, menu
+                                sections, and responsive design.</p>
+                        </div>
+                        <div class="work-actions">
+                            <a href="https://7ammed404.github.io/restaurant/" target="_blank" class="btn-project">
+                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/7ammed404/restaurant" target="_blank" class="btn-code" title="Source Code">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
 
-      <!-- Contact Section -->
-      <section class="contact-section" id="contact">
-        <h2 class="section-title">Get In Touch</h2>
-        <div class="contact-container">
-          <form
-            action="https://formsubmit.co/abdelrahmanhammed4@gmail.com"
-            method="POST"
-            class="contact-form"
-          >
-            <div class="form-section">
-              <label for="name">Name</label>
-              <input
-                type="text"
-                id="name"
-                name="name"
-                placeholder="Your Name"
-                required
-              />
+                    <!-- Project 6 -->
+                    <div class="work">
+                        <div class="img-work">
+                            <img src="./image/portfolio.png" alt="Portfolio Website">
+                        </div>
+                        <div class="title-work">
+                            <h3>Portfolio Website</h3>
+                            <p>A personal portfolio built with HTML and CSS, showcasing projects, technical skills, and
+                                professional achievements.</p>
+                        </div>
+                        <div class="work-actions">
+                            <a href="https://7ammed404.github.io/portfolio1/" target="_blank" class="btn-project">
+                                Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/7ammed404/portfolio1" target="_blank" class="btn-code" title="Source Code">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Project 7: FutureTech 2040 -->
+                    <div class="work">
+                        <div class="img-work">
+                            <!-- Make sure to place FutureTech 2040.png inside ./image/ folder -->
+                            <img src="./image/FutureTech 2040.png" alt="FutureTech 2040"
+                                onerror="this.onerror=null; this.src='./image/dasbord.png';">
+                        </div>
+                        <div class="title-work">
+                            <h3>FutureTech 2040</h3>
+                            <p>A futuristic technology concept web project built with modern layout structures, sleek
+                                visuals, and responsive design.</p>
+                        </div>
+                        <div class="work-actions">
+                            <a href="https://github.com/7ammed404" target="_blank" class="btn-project">
+                                View on GitHub <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://github.com/7ammed404" target="_blank" class="btn-code" title="Source Code">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
             </div>
-            <div class="form-section">
-              <label for="email">Email</label>
-              <input
-                type="email"
-                id="email"
-                name="email"
-                placeholder="Your Email"
-                required
-              />
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-container">
+                <form action="https://formsubmit.co/abdelrahmanhammed4@gmail.com" method="POST" class="contact-form">
+                    <div class="form-section">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Name" required />
+                    </div>
+                    <div class="form-section">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email" required />
+                    </div>
+                    <div class="form-section">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-solid fa-paper-plane"></i> Send Message
+                    </button>
+                </form>
             </div>
-            <div class="form-section">
-              <label for="message">Message</label>
-              <textarea
-                id="message"
-                name="message"
-                rows="5"
-                placeholder="Your Message..."
-                required
-              ></textarea>
-            </div>
-            <button type="submit" class="btn-submit">
-              <i class="fa-solid fa-paper-plane"></i> Send Message
-            </button>
-          </form>
-        </div>
-      </section>
+        </section>
     </main>
 
     <!-- Footer -->
     <footer class="main-footer">
-      <div class="social-contact">
-        <a
-          href="https://www.facebook.com/profile.php?id=100087276633507"
-          class="social-link facebook"
-          target="_blank"
-          aria-label="Facebook"
-          ><i class="fa-brands fa-facebook"></i
-        ></a>
-        <a
-          href="https://www.instagram.com/3bdo_mo7med21/"
-          class="social-link instagram"
-          target="_blank"
-          aria-label="Instagram"
-          ><i class="fa-brands fa-instagram"></i
-        ></a>
-        <a
-          href="https://www.linkedin.com/in/abdelrahman-hammed-9b8a793a3/"
-          class="social-link linkedin"
-          target="_blank"
-          aria-label="LinkedIn"
-          ><i class="fa-brands fa-linkedin"></i
-        ></a>
-        <a
-          href="https://wa.me/201203178981"
-          class="social-link whatsapp"
-          target="_blank"
-          aria-label="WhatsApp"
-          ><i class="fa-brands fa-whatsapp"></i
-        ></a>
-        <a
-          href="https://github.com/7ammed404/"
-          class="social-link github"
-          target="_blank"
-          aria-label="GitHub"
-          ><i class="fa-brands fa-github"></i
-        ></a>
-      </div>
+        <div class="social-contact">
+            <a href="https://www.facebook.com/profile.php?id=100087276633507" class="social-link facebook"
+                target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/3bdo_mo7med21/" class="social-link instagram" target="_blank"
+                aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/abdelrahman-hammed-9b8a793a3/" class="social-link linkedin"
+                target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://wa.me/201203178981" class="social-link whatsapp" target="_blank"
+                aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://github.com/7ammed404/" class="social-link github" target="_blank"
+                aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
 
-      <p>&copy; 2026 Hammed. All Rights Reserved.</p>
+        <p>&copy; 2026 Hammed. All Rights Reserved.</p>
     </footer>
 
     <!-- Floating Social Media Buttons (Bottom Left) -->
     <div class="wraper" id="socialWrapper">
-      <button
-        class="mai-btn"
-        id="socialToggleBtn"
-        aria-label="Toggle Social Links"
-      >
-        <span class="sup-btn-plane"
-          ><i class="fa-solid fa-paper-plane"></i
-        ></span>
-        <span class="sup-btn-close"><i class="fa-solid fa-xmark"></i></span>
-      </button>
-      <div class="social-wraper">
-        <a
-          href="https://www.facebook.com/profile.php?id=100087276633507"
-          class="social-link facebook"
-          target="_blank"
-          ><i class="fa-brands fa-facebook"></i
-        ></a>
-        <a
-          href="https://www.instagram.com/3bdo_mo7med21/"
-          class="social-link instagram"
-          target="_blank"
-          ><i class="fa-brands fa-instagram"></i
-        ></a>
-        <a
-          href="https://www.linkedin.com/in/abdelrahman-hammed-9b8a793a3/"
-          class="social-link linkedin"
-          target="_blank"
-          ><i class="fa-brands fa-linkedin"></i
-        ></a>
-        <a
-          href="https://wa.me/201203178981"
-          class="social-link whatsapp"
-          target="_blank"
-          ><i class="fa-brands fa-whatsapp"></i
-        ></a>
-        <a
-          href="https://github.com/7ammed404/"
-          class="social-link github"
-          target="_blank"
-          ><i class="fa-brands fa-github"></i
-        ></a>
-      </div>
+        <button class="mai-btn" id="socialToggleBtn" aria-label="Toggle Social Links">
+            <span class="sup-btn-plane"><i class="fa-solid fa-paper-plane"></i></span>
+            <span class="sup-btn-close"><i class="fa-solid fa-xmark"></i></span>
+        </button>
+        <div class="social-wraper">
+            <a href="https://www.facebook.com/profile.php?id=100087276633507" class="social-link facebook"
+                target="_blank"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/3bdo_mo7med21/" class="social-link instagram" target="_blank"><i
+                    class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.linkedin.com/in/abdelrahman-hammed-9b8a793a3/" class="social-link linkedin"
+                target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://wa.me/201203178981" class="social-link whatsapp" target="_blank"><i
+                    class="fa-brands fa-whatsapp"></i></a>
+            <a href="https://github.com/7ammed404/" class="social-link github" target="_blank"><i
+                    class="fa-brands fa-github"></i></a>
+        </div>
     </div>
 
     <!-- Scroll to Top Button (Bottom Right) -->
-    <button
-      id="scrollTopBtn"
-      class="scroll-top-btn"
-      aria-label="Scroll to top"
-      title="Back to Top"
-    >
-      <i class="fa-solid fa-arrow-up"></i>
+    <button id="scrollTopBtn" class="scroll-top-btn" aria-label="Scroll to top" title="Back to Top">
+        <i class="fa-solid fa-arrow-up"></i>
     </button>
 
     <script src="script.js"></script>
-  </body>
+</body>
+
 </html>
